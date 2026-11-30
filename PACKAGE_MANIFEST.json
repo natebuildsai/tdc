@@ -1,11 +1,11 @@
 {
   "package": "TDC — The Director's Contract, portable edition",
   "methodology_version": "1.0.0",
-  "edition": "portable edition (public candidate, not yet published)",
-  "license": "not granted; see LICENSING.md",
-  "file_count": 82,
+  "edition": "portable edition",
+  "license": "Apache-2.0 (see LICENSE and NOTICE)",
+  "file_count": 84,
   "tree_digest_algorithm": "SHA-256 over UTF-8 text of lines 'path|bytes|sha256\\n' for every listed file, sorted by path",
-  "tree_digest": "90e41d061a1d66b4a338fae61a96ad426d9bcd684fb2e8b58a640061d4b9af01",
+  "tree_digest": "dc1548cb07e9ee0afa94b1f055e162ee4123acf9bae658e03fa8277e9d6963a4",
   "note": "New integrity records for this edition; not comparable to any private package hash.",
   "files": [
     {
@@ -19,19 +19,29 @@
       "sha256": "c8cb6e2b9f687599490e2c4560917e94637e720ab61d99827c5c91df9daa33e8"
     },
     {
+      "path": "LICENSE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
       "path": "LICENSING.md",
-      "bytes": 231,
-      "sha256": "6d7983f654529a458b515a83d61aedbbf79769a351c5aa02e28526155d4fd90c"
+      "bytes": 573,
+      "sha256": "662cd002a8ef2c4a516dc82677dfd073202d808bf0476a130036a7ef3e47292d"
     },
     {
       "path": "LINEAGE.md",
-      "bytes": 2824,
-      "sha256": "2648e0bc5daa105dca183ebc7f73bbb980df1bbe1d21f17aeecc99d5476cab16"
+      "bytes": 2828,
+      "sha256": "1b12ee3e88db8d81eb3fcb0f37bbfdd0772b8acef9dea7cdd0a96ffbd73d1fbc"
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 242,
+      "sha256": "986552562b2491dfcca593708528655d95466278ac82a575191a410f1b50e27c"
     },
     {
       "path": "README.md",
-      "bytes": 6465,
-      "sha256": "58695fef60c0fc38f461e84402e4f8d9b928df1ae183ba48a4abfaff3a4fa501"
+      "bytes": 6523,
+      "sha256": "1d60c949c30eec6785e4a2c1ccb8a11fce97f669f8019de3c404e377057b19fc"
     },
     {
       "path": "REFERENCE_INSTALLATION.md",

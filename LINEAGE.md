@@ -1,6 +1,6 @@
 # Lineage
 
-This is the **portable edition of TDC 1.0.0** (a public candidate, not yet published). The methodology version is unchanged: **1.0.0**. No new version number has been assigned.
+This is the **portable edition of TDC 1.0.0**, licensed under Apache-2.0. The methodology version is unchanged: **1.0.0**. No new version number has been assigned.
 
 ## What this edition changed
 
@@ -23,7 +23,7 @@ This is the **portable edition of TDC 1.0.0** (a public candidate, not yet publi
   - with no allowance view configured, substantial native reviews need an Owner attestation of allowance, which may be standing and scoped.
 - **Predecessor references were generalized.** In this package, "predecessor" means the governance framework that TDC 1.0.0 superseded in the reference installation. That framework's text is not included.
 - **Decision identifiers.** Identifiers such as D-011 or D-030 refer to the reference installation's decision ledger. They are kept for lineage; the ledger itself is not included.
-- **New documents** for adopters: README, CONFIGURATION, a configuration template, INSTALL, this lineage note, LICENSING and REFERENCE_INSTALLATION.
+- **New documents** for adopters: README, CONFIGURATION, a configuration template, INSTALL, this lineage note, LICENSE, NOTICE, LICENSING and REFERENCE_INSTALLATION.
 
 ## What this edition excludes
 

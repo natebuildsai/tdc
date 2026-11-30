@@ -9,7 +9,7 @@ TDC is a governance method for doing serious engineering with AI agents while a 
 
 This is the **portable edition of TDC 1.0.0**. The methodology's rules are preserved and its version is unchanged from the private installation it was developed in; the additions this edition makes are listed in [LINEAGE.md](LINEAGE.md). Values that belonged to that one installation (paths, hosts, worker systems, budgets) have been replaced with configuration fields that **fail closed**.
 
-> **Status: public candidate, not yet published.** No licence has been granted. See [LICENSING.md](LICENSING.md).
+> **Licence:** Apache-2.0. See [LICENSE](LICENSE), [NOTICE](NOTICE) and [LICENSING.md](LICENSING.md).
 
 ## Roles
 
@@ -46,7 +46,8 @@ agents/                   the read-only reviewer agent definition
 Templates/                contract, return, review, handover and restore templates
 REFERENCE_INSTALLATION.md the installation TDC was developed in (context only, no authority)
 LINEAGE.md                what this edition changed and what it excludes
-LICENSING.md              licence status
+LICENSE, NOTICE            Apache-2.0 licence and notice
+LICENSING.md              what the licence means here
 PACKAGE_MANIFEST.json, SHA256SUMS   integrity records for this edition
 ```
 
