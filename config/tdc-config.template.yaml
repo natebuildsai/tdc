@@ -1,0 +1,59 @@
+# TDC 1.0.0 portable edition: configuration template.
+# Copy to ~/.claude/tdc/tdc-config.yaml (Seniors) and supply a copy to the Director environment.
+# Every value starts empty. Empty means UNSET, and unset means UNAVAILABLE (fail closed).
+# See CONFIGURATION.md for each key's meaning and fail-closed behavior. Fill values only after the Owner confirms them.
+
+# The human Owner who holds final authority.
+OWNER_IDENTITY: ""
+# Projects governed and the authorized workspace of each.
+PROJECT_BOUNDARIES: ""
+# Where the Director runs.
+DIRECTOR_ENVIRONMENT: ""
+# The runtime that executes Senior skills.
+SENIOR_RUNTIME: ""
+# Machines Seniors operate on.
+HOSTS: ""
+# Directories where project work may be created.
+WORKSPACE_ROOTS: ""
+# Permanent home of each stable Senior lane.
+LANE_HOMES: ""
+# Canonical Source Folder storage root.
+SOURCE_FOLDER_ROOT: ""
+# Where the Owner delivers new Source Folder generations.
+SOURCE_FOLDER_DELIVERY_LOCATION: ""
+# Independent host protection and workload admission.
+HOST_RESOURCE_AUTHORITY: ""
+# (optional) Shared heavy-work scheduling queue.
+HEAVY_WORK_QUEUE: ""
+# (optional) Whether the Coordinator role exists and how its seat is designated.
+COORDINATOR: ""
+# (optional) The Coordinator's permanent workspace.
+COORDINATION_WORKSPACE: ""
+# (optional) How lanes message each other.
+MESSAGING_INTERFACE: ""
+# Execution interface for Subordinate work.
+WORKER_INTERFACE: ""
+# Default logical worker intent; must be one of WORKER_ALLOWED_INTENTS.
+WORKER_DEFAULT_INTENT: ""
+# Logical worker intents that may be selected.
+WORKER_ALLOWED_INTENTS: ""
+# Owner switch that hard-denies paid dispatch.
+WORKER_CIRCUIT_BREAKER: ""
+# (optional) Gateway beneath the worker interface that realizes models and providers.
+INFERENCE_GATEWAY: ""
+# Who may authorize spending, and on which accounts.
+FINANCIAL_AUTHORITY: ""
+# Owner budget posture and limits.
+BUDGETS: ""
+# (optional) Read-only view of AI subscription and API allowance; Owner attestation substitutes.
+AI_ALLOWANCE_VIEW: ""
+# Resources workers must never reach.
+PROTECTED_RESOURCES: ""
+# The independent review model ("Sonnet" throughout the package).
+ADJUDICATOR: ""
+# Installed read-only reviewer agent definition.
+ADJUDICATOR_AGENT_DEFINITION: ""
+# (optional) Separately qualified isolated environment for execution-based review.
+ISOLATED_REVIEW_VEHICLE: ""
+# (optional) Project-specific version ladder.
+VERSIONING_POLICY: ""
