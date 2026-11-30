@@ -5,7 +5,7 @@
   "license": "Apache-2.0 (see LICENSE and NOTICE)",
   "file_count": 84,
   "tree_digest_algorithm": "SHA-256 over UTF-8 text of lines 'path|bytes|sha256\\n' for every listed file, sorted by path",
-  "tree_digest": "dc1548cb07e9ee0afa94b1f055e162ee4123acf9bae658e03fa8277e9d6963a4",
+  "tree_digest": "781854905ebb6860bf6d2d58c071f3198e5b3eb4c8cc227b83217b45d7424335",
   "note": "New integrity records for this edition; not comparable to any private package hash.",
   "files": [
     {
@@ -25,8 +25,8 @@
     },
     {
       "path": "LICENSING.md",
-      "bytes": 573,
-      "sha256": "662cd002a8ef2c4a516dc82677dfd073202d808bf0476a130036a7ef3e47292d"
+      "bytes": 886,
+      "sha256": "04ff892e7f06043a563dee69d1d9ee04f683d6e28f0dd0d23c5474cc10c28b1d"
     },
     {
       "path": "LINEAGE.md",
@@ -40,8 +40,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 6523,
-      "sha256": "1d60c949c30eec6785e4a2c1ccb8a11fce97f669f8019de3c404e377057b19fc"
+      "bytes": 6522,
+      "sha256": "f875557f70917c693715702220a49ba9ddd23e69ae3378ae25850e09ec349ff6"
     },
     {
       "path": "REFERENCE_INSTALLATION.md",

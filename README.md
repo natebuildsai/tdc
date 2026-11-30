@@ -46,7 +46,7 @@ agents/                   the read-only reviewer agent definition
 Templates/                contract, return, review, handover and restore templates
 REFERENCE_INSTALLATION.md the installation TDC was developed in (context only, no authority)
 LINEAGE.md                what this edition changed and what it excludes
-LICENSE, NOTICE            Apache-2.0 licence and notice
+LICENSE, NOTICE           Apache-2.0 licence and notice
 LICENSING.md              what the licence means here
 PACKAGE_MANIFEST.json, SHA256SUMS   integrity records for this edition
 ```
